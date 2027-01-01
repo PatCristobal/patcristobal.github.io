@@ -1,9 +1,17 @@
 window.INFO={
  "drafts": false,
- "email": null,
+ "email": "neilcristobal0017@gmail.com",
  "telegram": "+639487390572",
- "clientsConfirmed": false,
- "clients": [],
+ "clientsConfirmed": true,
+ "clients": [
+  "SteelSeries",
+  "Mobile Legends",
+  "GCash",
+  "Infinix",
+  "Bear Brand",
+  "Mementos",
+  "Trax"
+ ],
  "price": null,
  "firstCut": null,
  "revisions": null,

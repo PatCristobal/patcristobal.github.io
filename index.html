@@ -86,7 +86,7 @@ figcaption{margin-top:18px;font-size:16px;color:var(--soft)}figcaption b{color:v
 #rates{padding:clamp(64px,8vw,120px) var(--pad);background:#fff}
 .deal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;margin:clamp(36px,4vw,60px) 0}
 .deal dt{font-size:16px;color:var(--soft)}.deal dd{margin:4px 0 0;font-size:clamp(28px,2.7vw,42px);font-weight:750;letter-spacing:-.035em;line-height:1.1}.deal .ph{display:table;margin-top:12px}
-.faq{border-top:2px solid var(--ink)}
+.faq{border-top:2px solid var(--ink);margin-top:clamp(36px,4vw,60px)}
 .faq details{border-bottom:1px solid var(--g2)}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:68px;font-size:20px;font-weight:650;letter-spacing:-.01em}.faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font-size:28px;font-weight:450;line-height:1}.faq details[open] summary::after{content:"−"}
@@ -121,7 +121,7 @@ figcaption{margin-top:18px;font-size:16px;color:var(--soft)}figcaption b{color:v
 [hidden]{display:none!important}
 #contact{background:var(--g2);position:relative;overflow:hidden;min-height:calc(100svh - var(--bar));display:flex;flex-direction:column;justify-content:space-between;padding:clamp(56px,7vw,100px) var(--pad) 36px}
 #contact h2{font-size:clamp(56px,10vw,190px);position:relative}
-.reach{position:relative;z-index:2;max-width:600px;font-size:20px}.reach .btn{margin-top:22px;min-height:60px;font-size:19px;max-width:100%}
+.reach{position:relative;z-index:2;max-width:760px;font-size:20px}.reach .btn{margin-top:22px;min-height:60px;font-size:19px;max-width:100%}
 .reach .btn:hover{background:#fff;color:var(--ink)}
 .ways{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.reach .ways .btn{margin-top:0}.reach .ghost{background:none}.reach .ghost:hover{background:var(--ink);color:#fff}
 .reach small{display:block;margin-top:14px;font-size:15px;min-height:23px}
@@ -179,7 +179,7 @@ dialog button{position:absolute;right:0;top:-54px;min-height:44px;padding:0 18px
 <section id="more" data-n="More"><div class="top"><h2 class="big">More edits</h2><div class="chips" id="chips" role="group" aria-label="Filter videos"></div></div><div class="bin" id="bin"></div><p class="all"><a class="btn" href="work.html">See all work</a></p></section>
 <div class="quotes" id="quotes" hidden><h2 class="big">What clients say</h2><div></div></div>
 <section id="about" data-n="About"><div class="say" id="say"><div><p id="bio"></p><p class="pen" id="count" aria-hidden="true"></p><a class="btn more-me" href="about.html">More about me</a></div></div></section>
-<section id="rates" data-n="Rates"><h2 class="big">Before you ask.</h2>
+<section id="rates" data-n="FAQ"><h2 class="big">Before you ask.</h2>
  <dl class="deal" id="deal"></dl>
  <div class="faq" id="faq"></div></section>
 <section id="contact" data-n="Contact"><h2 class="big">Send me the raw&nbsp;stuff.</h2><div class="reach"><p>Got footage and a deadline? I’m available for work.<span id="reply"></span></p><span class="ways"><a class="btn" href="contact.html">Start a project</a><button class="btn ghost" id="mail" type="button"></button><a class="btn ghost" id="tg" target="_blank" rel="noopener">Telegram</a></span><small id="copied" role="status"></small></div></section>
@@ -247,7 +247,7 @@ const I=window.INFO,hold=(t,x='')=>`<span class="ph ${x}">${t}</span>`;
 if(I.clientsConfirmed||I.drafts){$('#names').hidden=false;$('#names ul').innerHTML=I.clients.map(c=>`<li>${c}</li>`).join('');$('#names .ph').hidden=I.clientsConfirmed}
 const Q=I.drafts?I.quotes:I.quotes.filter(Boolean);
 if(Q.length){$('#quotes').hidden=false;$('#quotes div').innerHTML=Q.map(q=>q?`<figure><blockquote>“${q.text}”</blockquote><figcaption><b>${q.name}</b>, ${q.company}</figcaption></figure>`:`<figure class="empty"><blockquote>A line or two from a client about working with Pat.</blockquote><figcaption>${hold('Placeholder: client quote')}</figcaption></figure>`).join('')}
-$('#deal').innerHTML=[['Price',I.price,'Starting price'],['First cut',I.firstCut,'X days'],['Changes',I.revisions,'X rounds'],['Reply time',I.reply,'X hours']].filter(r=>r[1]||I.drafts).map(([k,v,x])=>`<div><dt>${k}</dt><dd>${v||`<span class="dim">${x}</span>${hold('Placeholder')}`}</dd></div>`).join('');
+$('#deal').innerHTML=[['Price',I.price],['First cut',I.firstCut],['Changes',I.revisions],['Reply time',I.reply]].filter(r=>r[1]).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');$('#deal').hidden=!$('#deal').children.length;
 $('#faq').innerHTML=I.faq.filter(r=>r[1]||I.drafts).map(([q,a])=>`<details><summary>${q}</summary><p>${a||hold('Placeholder: Pat’s answer')}</p></details>`).join('');
 if(I.reply)$('#reply').textContent=` I usually reply within ${I.reply}.`;
 $('#mail').hidden=!I.email;$('#mail').textContent=I.email||'';$('#mail').dataset.mail=I.email||'';$('#tg').href='https://t.me/'+I.telegram;
