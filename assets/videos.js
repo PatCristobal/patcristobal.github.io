@@ -7,6 +7,14 @@ window.VIDEOS=[{"f":"steelseries","t":"SteelSeries","k":"UGC ad","r":"9/16","g":
 {"f":"kaybear","t":"Kaybear × Bear Brand","k":"UGC ad","r":"9/16","g":"Ads","w":1080,"h":1920,"len":"0:32"},
 {"f":"trax","t":"Trax","k":"Luxury brand intro","r":"16/9","g":"Brands","w":2560,"h":1440,"len":"0:12"},
 {"f":"chrome","t":"Chrome Hearts Deals","k":"Reel","r":"9/16","g":"Brands","w":2160,"h":3840,"len":"1:12"},
+{"f":"raph2","t":"Carpenter pants","k":"Talking reel","r":"9/16","g":"Brands","w":2160,"h":3840,"len":"1:21"},
+{"f":"universal","t":"Universal Standard","k":"UGC ad","r":"9/16","g":"Ads","w":1080,"h":1920,"len":"1:30"},
+{"f":"varsity","t":"Varsity jacket","k":"Product reel","r":"9/16","g":"Brands","w":2160,"h":3840,"len":"0:24"},
+{"f":"rocky","t":"A$AP Rocky intro","k":"Documentary intro","r":"16/9","g":"Long-form","w":1920,"h":1080,"len":"1:28"},
+{"f":"raph1","t":"Counter offer","k":"Reel","r":"9/16","g":"Brands","w":2160,"h":3840,"len":"1:06"},
+{"f":"travis","t":"Travis Scott intro","k":"Documentary intro","r":"16/9","g":"Long-form","w":1920,"h":1080,"len":"0:52"},
+{"f":"reel1","t":"Double your money","k":"Reel","r":"9/16","g":"Brands","w":2160,"h":3840,"len":"0:49"},
+{"f":"cap","t":"When cap rappers mess with real gangsta","k":"Long-form","r":"16/9","g":"Long-form","w":1920,"h":1080,"len":"12:14"},
 {"f":"infinix","t":"Infinix","k":"Unboxing reel","r":"9/16","g":"Ads","w":1080,"h":1920,"len":"1:17"},
 {"f":"mlbb2","t":"Mobile Legends × GCash 2","k":"Gaming ad","r":"3/4","g":"Gaming","w":1080,"h":1440,"len":"1:11"},
 {"f":"fitness","t":"Fitness reel 3","k":"Reel","r":"9/16","g":"Brands","w":1080,"h":1920,"len":"0:15"},
@@ -21,4 +29,4 @@ window.VIDEOS=[{"f":"steelseries","t":"SteelSeries","k":"UGC ad","r":"9/16","g":
 {"f":"realestate","t":"Three projects to consider","k":"Real estate reel","r":"9/16","g":"Brands","w":1080,"h":1920,"len":"0:34"},
 {"f":"mementos1","t":"Mementos intro","k":"Luxury brand intro","r":"16/9","g":"Brands","w":2560,"h":1440,"len":"0:12"}];
 window.DETAILS={"steelseries":{"about":"UGC ad for SteelSeries gaming gear.","year":"2025"}};
-window.CLIENTS={"steelseries":"SteelSeries","mlbb":"Mobile Legends × GCash","mlbb2":"Mobile Legends × GCash","tpwr":"T-Pwr","mementos":"Mementos","mementos1":"Mementos","easypaw":"Easy Paw","barabai":"Barabai PH","barabai2":"Barabai PH","kaybear":"Kaybear × Bear Brand","trax":"Trax","chrome":"Chrome Hearts Deals","infinix":"Infinix","kanpani":"Kanpani Girls","afford":"Afford Store","cinemed":"CineMed"};
+window.CLIENTS={"steelseries":"SteelSeries","mlbb":"Mobile Legends × GCash","mlbb2":"Mobile Legends × GCash","tpwr":"T-Pwr","mementos":"Mementos","mementos1":"Mementos","easypaw":"Easy Paw","barabai":"Barabai PH","barabai2":"Barabai PH","kaybear":"Kaybear × Bear Brand","trax":"Trax","chrome":"Chrome Hearts Deals","infinix":"Infinix","kanpani":"Kanpani Girls","afford":"Afford Store","cinemed":"CineMed","raph1":"ByRaph","raph2":"ByRaph","universal":"Universal Standard"};
