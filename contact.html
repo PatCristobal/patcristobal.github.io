@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact, Pat Cristobal</title>
+<meta name="description" content="Start a video editing project with Pat Cristobal.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="Contact, Pat Cristobal"><meta property="og:description" content="Start a video editing project with Pat Cristobal.">
+<meta property="og:image" content="https://patcristobal.github.io/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<style>
+/* Email, Telegram and a short form that fills in a message. Black, white, grays; Schibsted Grotesk. */
+:root{color-scheme:light;--ink:#000;--soft:#5c5c5c;--mid:#4a4a4a;--g1:#f0f0f0;--g2:#d2d2d2;--g3:#9a9a9a;--bar:68px;--pad:clamp(18px,3vw,48px);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--g2);color:var(--ink);font:17px/1.5 "Schibsted Grotesk",Arial,sans-serif;overflow-x:clip;padding-bottom:var(--bar)}
+h1,h2,p,ol{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.big{font-weight:800;line-height:.92;letter-spacing:-.045em;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--ink);color:#fff;border:0;text-decoration:none;font-weight:650;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px var(--pad);position:relative;z-index:3}
+.logo{font-weight:800;letter-spacing:-.02em;text-decoration:none;font-size:18px}
+.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.ghost:hover{background:var(--ink);color:#fff}
+
+main{position:relative;min-height:calc(100svh - var(--bar) - 90px);padding:clamp(16px,3vw,40px) var(--pad) clamp(56px,7vw,100px);overflow:hidden}
+h1{font-size:clamp(64px,11vw,200px);max-width:8.5em;position:relative;z-index:2}
+.lede{margin-top:26px;font-size:20px;max-width:34ch;position:relative;z-index:2}
+
+/* the two ways in */
+.ways{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,400px));gap:14px;margin-top:clamp(36px,5vw,64px)}
+.way{display:flex;flex-direction:column;gap:6px;padding:24px 26px;border-radius:20px;background:#fff;text-decoration:none;transition:translate .3s var(--ease),box-shadow .3s}
+.way:hover{translate:0 -3px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.way .k{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--soft)}
+.way svg{width:20px;height:20px;flex:none}
+.way .v{font-size:clamp(22px,2.2vw,30px);font-weight:750;letter-spacing:-.02em;line-height:1.15;overflow-wrap:anywhere}
+.way .a{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.way .btn{min-height:44px;padding:0 18px;font-size:15px}
+.way .btn:hover{background:var(--g1)}
+.way .ghost:hover{background:var(--ink);color:#fff}
+#copied{min-height:22px;font-size:14px;color:var(--soft)}
+
+/* the brief: fills in a message, nothing is sent from the page itself */
+.brief{position:relative;z-index:2;margin-top:clamp(48px,6vw,88px);max-width:660px}
+.brief h2{font-size:clamp(38px,4vw,64px);margin-bottom:28px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px 14px}.full{grid-column:1/-1}
+form>label,legend{font-weight:650;font-size:16px}legend{padding:0;margin-bottom:8px}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+form input:not([type=radio]),textarea{display:block;width:100%;margin-top:8px;min-height:54px;padding:13px 16px;border:2px solid transparent;border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-weight:450}
+textarea{resize:vertical}::placeholder{color:#6b6b6b;opacity:1}
+form input:not([type=radio]):focus,textarea:focus{outline:0;box-shadow:none;border-color:var(--ink)}
+fieldset label{position:relative;cursor:pointer}fieldset input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+fieldset span{display:flex;align-items:center;min-height:46px;padding:0 18px;border-radius:99px;border:2px solid var(--ink);font-weight:600}
+fieldset input:checked+span{background:var(--ink);color:#fff}fieldset input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+#sent{min-height:26px;font-size:15px;white-space:pre-wrap}
+
+/* timeline: the site's stops */
+#tl{position:fixed;inset:auto 0 0;height:var(--bar);z-index:50;background:#141414;color:#fff;border-top:1px solid var(--mid);display:flex}
+#tc{flex:none;width:128px;display:grid;place-items:center;font-variant-numeric:tabular-nums;font-weight:700;border-right:1px solid var(--mid)}
+.lane{position:relative;flex:1;display:flex;gap:3px;padding:8px 4px}
+.lane a{flex:1 1 0;border-radius:6px;background:var(--mid);display:flex;align-items:center;padding:0 14px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;overflow:hidden;transition:background .2s}
+.lane a:hover{background:#666}.lane a.on{background:#fff;color:#000;flex-grow:2}
+#ph{position:absolute;top:-12px;bottom:0;width:2px;background:#fff;pointer-events:none;filter:drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000)}
+#ph::before{content:"";position:absolute;top:-4px;left:-9px;width:20px;height:18px;background:#fff;clip-path:polygon(0 0,100% 0,100% 50%,50% 100%,0 50%)}
+
+@media(max-width:860px){
+ :root{--bar:58px}
+ header .ghost{display:none}header .btn{min-height:44px;padding:0 18px}
+ .ways{grid-template-columns:1fr}
+ #tc{display:none}.lane a{padding:0 10px;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><a class="logo" href="index.html">Pat Cristobal</a><a class="btn ghost" href="work.html">All work</a></header>
+<main>
+ <h1 class="big">Send me the raw stuff.</h1>
+ <p class="lede">Tell me about the edit below, or message me wherever’s easier.<span id="reply"></span></p>
+ <div class="ways">
+  <div class="way" id="emw">
+   <span class="k"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Email</span>
+   <span class="v" id="em"></span>
+   <span class="a"><a class="btn" id="mailto">Write an email</a><button class="btn ghost" type="button" id="copy">Copy address</button></span>
+   <small id="copied" role="status"></small>
+  </div>
+  <a class="way" id="tg" target="_blank" rel="noopener">
+   <span class="k"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 3.6 2.9 10.7c-1.3.5-1.2 1.3-.2 1.6l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4ZM9.3 13.9l9.1-5.8c.4-.3.8-.1.5.2l-7.5 6.8-.3 3.2-1.8-4.4Z"/></svg>Telegram</span>
+   <span class="v" id="tn"></span>
+   <span class="a"><span class="btn">Message on Telegram</span></span>
+  </a>
+ </div>
+ <section class="brief" aria-labelledby="bh">
+  <h2 class="big" id="bh">Start a project</h2>
+  <form id="f">
+   <label class="full">What’s the video for?<textarea name="what" rows="3" required placeholder="A launch, an ad, a weekly reel…"></textarea></label>
+   <fieldset class="full"><legend>Shape</legend><label><input type="radio" name="shape" value="Vertical" checked><span>Vertical</span></label><label><input type="radio" name="shape" value="Widescreen"><span>Widescreen</span></label><label><input type="radio" name="shape" value="Both"><span>Both</span></label></fieldset>
+   <label>Deadline<input name="deadline" autocomplete="off" placeholder="Next Friday"></label>
+   <label>Rough budget<input name="budget" autocomplete="off" placeholder="Optional"></label>
+   <label class="full">Link to the footage<input name="link" type="url" inputmode="url" placeholder="https://"></label>
+   <div class="full acts"><button class="btn" type="submit">Open in email</button><button class="btn ghost" type="button" id="cp">Copy for Telegram</button></div>
+   <p class="full" id="sent" role="status"></p>
+  </form>
+ </section>
+</main>
+<nav id="tl" aria-label="Site"><div id="tc">00:00:00</div><div class="lane" id="lane"><a href="index.html">Home</a><a href="work.html">All work</a><a href="about.html">About</a><a href="contact.html" class="on" aria-current="page">Contact</a><div id="ph"></div></div></nav>
+<script src="assets/menu.js"></script><script src="assets/info.js"></script><script src="assets/videos.js"></script>
+<script>{
+/* email, Telegram and reply time come from assets/info.js */
+const I=window.INFO,EMAIL=I.email,TELEGRAM=I.telegram,$=s=>document.querySelector(s);
+const like=(window.VIDEOS||[]).find(v=>v.f===new URLSearchParams(location.search).get('like'));
+const f=$('#f');if(like)f.what.value=`Something like ${like.t}. `;
+if(I.reply)$('#reply').textContent=` I usually reply within ${I.reply}.`;
+const mail=b=>`mailto:${EMAIL}?subject=${encodeURIComponent('Editing project')}&body=${encodeURIComponent(b)}`;
+const message=()=>['Hi Pat,','',...[['What it’s for',f.what.value],['Shape',f.shape.value],['Deadline',f.deadline.value],['Budget',f.budget.value],['Footage',f.link.value]].filter(x=>x[1].trim()).map(x=>x[0]+': '+x[1].trim())].join('\n');
+const copy=async(t,ok,el)=>{try{await navigator.clipboard.writeText(t);el.textContent=ok}catch{el.textContent=t}};
+$('#em').textContent=EMAIL||'';$('#mailto').href=mail('Hi Pat,\n\n');
+if(!EMAIL){$('#emw').remove();f.querySelector('[type=submit]').remove();$('#cp').classList.remove('ghost')}
+else $('#copy').onclick=()=>copy(EMAIL,'Email address copied',$('#copied'));
+f.onsubmit=e=>{e.preventDefault();if(!EMAIL)return $('#cp').click();location.href=mail(message());$('#sent').textContent='Your email app should open with this filled in. If it doesn’t, use Copy for Telegram and paste it anywhere.'};
+$('#cp').onclick=()=>{if(f.reportValidity())copy(message(),'Message copied. Open Telegram above and paste it.',$('#sent'))};
+$('#tn').textContent=TELEGRAM.replace(/^\+63(\d{3})(\d{3})(\d{4})$/,'+63 $1 $2 $3');$('#tg').href=`https://t.me/${TELEGRAM}`;
+$('#tg').setAttribute('aria-label',`Message Pat on Telegram at ${$('#tn').textContent}`);
+const on=$('.lane a.on');$('#ph').style.left=on.offsetLeft+on.offsetWidth/2+'px';addEventListener('resize',()=>$('#ph').style.left=on.offsetLeft+on.offsetWidth/2+'px');
+}</script></body></html>

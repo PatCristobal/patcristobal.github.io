@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All work, Pat Cristobal</title>
+<meta name="description" content="Ads, reels, gaming edits and brand films by video editor Pat Cristobal. Filter by category or shape.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="All work, Pat Cristobal"><meta property="og:description" content="Ads, reels, gaming edits and brand films by video editor Pat Cristobal. Filter by category or shape.">
+<meta property="og:image" content="https://patcristobal.github.io/assets/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+/* Every edit at its real shape. Same system as the other pages: black, white, grays; Schibsted Grotesk; one pen note. */
+:root{color-scheme:light;--ink:#000;--soft:#5c5c5c;--mid:#4a4a4a;--g1:#f0f0f0;--g2:#d2d2d2;--g3:#9a9a9a;--bar:68px;--pad:clamp(18px,3vw,48px);--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "Schibsted Grotesk",Arial,sans-serif;overflow-x:clip;padding-bottom:var(--bar)}
+h1,h2,p{margin:0}a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.big{font-weight:800;line-height:.92;letter-spacing:-.045em}
+.pen{font-family:"Nanum Pen Script",cursive;font-size:30px;line-height:.95}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--ink);color:#fff;border:0;text-decoration:none;font-weight:650;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px var(--pad)}
+.logo{font-weight:800;letter-spacing:-.02em;text-decoration:none;font-size:18px}
+
+/* heading + count */
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:clamp(24px,4vw,56px) var(--pad) 28px}
+.head h1{font-size:clamp(64px,11vw,200px)}
+.head h1 sup{font-size:.2em;letter-spacing:0;vertical-align:top;position:relative;top:.5em;margin-left:.15em;font-weight:700}
+.head .pen{max-width:9em;text-align:right;transform:rotate(-4deg);margin-bottom:12px}
+
+/* filters */
+.bar{position:sticky;top:0;z-index:20;background:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:14px var(--pad);border-bottom:1px solid var(--g2)}
+.grp{display:flex;flex-wrap:wrap;gap:8px}
+.grp button{min-height:44px;padding:0 18px;border-radius:99px;border:2px solid var(--ink);background:none;font-weight:600;transition:background .15s,color .15s}
+.grp button:hover{background:var(--g1)}
+.grp button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grp.shape button{border-color:var(--g2)}.grp.shape button[aria-pressed=true]{border-color:var(--ink)}
+.grp button svg{width:10px;height:14px;margin-right:8px;vertical-align:-1px;fill:none;stroke:currentColor;stroke-width:2}
+.grp button.w svg{width:18px;height:11px}
+.find{margin-left:auto;position:relative}
+.find input{min-height:44px;width:min(280px,100%);padding:0 16px 0 42px;border-radius:99px;border:2px solid var(--g2);background:var(--g1)}
+.find input:focus{border-color:var(--ink);background:#fff;outline:0}
+.find svg{position:absolute;left:15px;top:50%;width:16px;translate:0 -50%;fill:none;stroke:var(--soft);stroke-width:2.2;pointer-events:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#count{font-size:15px;color:var(--soft);padding:16px var(--pad) 0}
+
+/* justified grid: each row fills the width, each clip keeps its shape */
+#grid{display:flex;flex-wrap:wrap;gap:14px;padding:16px var(--pad) clamp(64px,8vw,120px)}
+#grid a{flex:none;width:calc(var(--r)*var(--h,320px));text-decoration:none}
+#grid .fr{display:block;position:relative;height:var(--h,320px);border-radius:12px;overflow:hidden;background:var(--g1)}
+#grid img{width:100%;height:100%;object-fit:cover;display:block;transition:scale .8s var(--ease)}
+#grid a:hover img{scale:1.04}
+#grid .ratio{position:absolute;left:10px;top:10px;padding:3px 10px;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:650}
+#grid b{display:block;margin-top:10px;font-weight:650;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#grid small{display:block;font-size:14px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.empty{width:100%;padding:60px 0;text-align:center}.empty p{font-size:22px;font-weight:650;margin-bottom:18px}
+
+/* timeline: every project is a clip; the playhead follows the scroll */
+#tl{position:fixed;inset:auto 0 0;height:var(--bar);z-index:50;background:#141414;color:#fff;border-top:1px solid var(--mid);display:flex}
+#tc{flex:none;width:128px;display:grid;place-items:center;font-variant-numeric:tabular-nums;font-weight:700;border-right:1px solid var(--mid)}
+.lane{position:relative;flex:1;display:flex;gap:3px;padding:8px 4px}
+.lane a{flex:1 1 0;border-radius:6px;background:var(--mid);transition:background .2s,opacity .2s}
+.lane a:hover{background:#888}.lane a.off{opacity:.3}
+#ph{position:absolute;top:-12px;bottom:0;left:4px;width:2px;background:#fff;pointer-events:none;filter:drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000)}
+#ph::before{content:"";position:absolute;top:-4px;left:-9px;width:20px;height:18px;background:#fff;clip-path:polygon(0 0,100% 0,100% 50%,50% 100%,0 50%)}
+
+@media(max-width:800px){
+ :root{--bar:58px}
+ header .btn{min-height:44px;padding:0 18px}
+ .head .pen{display:none}
+ .bar{gap:10px;position:static}.grp{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;scrollbar-width:none}.grp button{flex:none}
+ .find{margin-left:0;width:100%}.find input{width:100%}
+ #grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:12px}
+ #grid a{width:auto}#grid .fr{height:auto;aspect-ratio:9/16}#grid a.wide{grid-column:span 2}#grid a.wide .fr{aspect-ratio:var(--r)}
+ #tc{display:none}.lane{gap:2px}.lane a{border-radius:4px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><a class="logo" href="index.html">Pat Cristobal</a><a class="btn" href="contact.html">Let’s talk</a></header>
+<main>
+<div class="head"><h1 class="big">All work<sup id="total"></sup></h1><p class="pen" aria-hidden="true">mostly vertical. as it should be.</p></div>
+<div class="bar">
+ <div class="grp" id="cat" role="group" aria-label="Category"></div>
+ <div class="grp shape" id="shape" role="group" aria-label="Shape"></div>
+ <label class="find"><span class="vh">Search edits</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l6 6"/></svg><input id="q" type="search" placeholder="Search by brand or title" autocomplete="off"></label>
+</div>
+<p id="count" role="status"></p>
+<div id="grid"></div>
+</main>
+<nav id="tl" aria-label="All projects"><div id="tc"></div><div class="lane" id="lane"><div id="ph"></div></div></nav>
+<script src="assets/menu.js"></script><script src="assets/videos.js"></script>
+<script>{
+const $=s=>document.querySelector(s),V=window.VIDEOS.map(v=>({...v,n:eval(v.r)})),CL=window.CLIENTS||{};
+const shapeOf=v=>v.n<.6?'Vertical':v.n>1.2?'Widescreen':'Other';
+const cats=['All','Ads','Gaming','Brands','Long-form'],shapes=[['All shapes',''],['Vertical','v'],['Widescreen','w']];
+const icon=k=>k==='v'?'<svg viewBox="0 0 10 14" aria-hidden="true"><rect x="1" y="1" width="8" height="12" rx="1.5"/></svg>':k==='w'?'<svg viewBox="0 0 18 11" aria-hidden="true"><rect x="1" y="1" width="16" height="9" rx="1.5"/></svg>':'';
+const p=new URLSearchParams(location.search);let cat=cats.includes(p.get('g'))?p.get('g'):'All',shape=['Vertical','Widescreen'].includes(p.get('s'))?p.get('s'):'',q='';
+$('#total').textContent=V.length;
+const chips=()=>{$('#cat').innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cat}">${c}</button>`).join('');
+ $('#shape').innerHTML=shapes.map(([l,k])=>`<button type="button" class="${k}" data-s="${k?l:''}" aria-pressed="${(k?l:'')===shape}">${icon(k)}${l}</button>`).join('')};
+const match=v=>(cat==='All'||v.g===cat)&&(!shape||shapeOf(v)===shape)&&(!q||(v.t+' '+(CL[v.f]||'')+' '+v.k).toLowerCase().includes(q));
+const draw=()=>{const L=V.filter(match);
+ $('#grid').innerHTML=L.length?L.map(v=>`<a href="project.html?v=${v.f}" class="${v.n>1.2?'wide':''}" style="--r:${v.n}"><span class="fr"><img loading="lazy" src="assets/v/${v.f}.jpg" alt=""><span class="ratio">${v.r.replace('/',':')}</span></span><b>${v.t}</b><small>${v.k}</small></a>`).join('')
+  :`<div class="empty"><p>No edits match that.</p><button class="btn" type="button" id="reset">Clear filters</button></div>`;
+ $('#count').textContent=`${L.length} of ${V.length} edits`;
+ lane.querySelectorAll('a').forEach((a,i)=>a.classList.toggle('off',!match(V[i])));
+ const u=new URLSearchParams();if(cat!=='All')u.set('g',cat);if(shape)u.set('s',shape);history.replaceState(null,'',location.pathname+(u.size?'?'+u:''));
+ fit();place()};
+/* justified rows: grow each row until it fills the width at a sensible height */
+const fit=()=>{if(innerWidth<=800)return;const A=[...$('#grid').querySelectorAll('a')],W=$('#grid').clientWidth-2*parseFloat(getComputedStyle($('#grid')).paddingLeft)-1,G=14,max=Math.min(420,W*.3);let row=[],sum=0;
+ const end=h=>{row.forEach(a=>a.style.setProperty('--h',h+'px'));row=[];sum=0};
+ for(const a of A){row.push(a);sum+=+a.style.getPropertyValue('--r');const h=(W-G*(row.length-1))/sum;if(h<=max)end(h)}if(row.length)end(Math.min(max,(W-G*(row.length-1))/sum))};
+const lane=$('#lane');lane.insertAdjacentHTML('afterbegin',V.map(v=>`<a href="project.html?v=${v.f}" title="${v.t}" aria-label="${v.t}"></a>`).join(''));
+$('#tc').textContent=`${V.length} edits`;
+const place=()=>{const m=document.documentElement.scrollHeight-innerHeight;$('#ph').style.left=4+(lane.clientWidth-10)*(m>0?scrollY/m:0)+'px'};
+$('#cat').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;chips();draw();$('#cat').querySelector('[aria-pressed=true]').focus()};
+$('#shape').onclick=e=>{const b=e.target.closest('button');if(!b)return;shape=b.dataset.s;chips();draw();$('#shape').querySelector('[aria-pressed=true]').focus()};
+$('#q').oninput=e=>{q=e.target.value.trim().toLowerCase();draw()};
+$('#grid').onclick=e=>{if(e.target.id==='reset'){cat='All';shape='';q='';$('#q').value='';chips();draw()}};
+addEventListener('scroll',place,{passive:true});new ResizeObserver(()=>{fit();place()}).observe(document.body);
+chips();draw();
+}</script></body></html>
